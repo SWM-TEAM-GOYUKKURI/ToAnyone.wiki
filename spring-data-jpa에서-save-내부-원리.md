@@ -1,4 +1,4 @@
-# JPA save 내부 원리
+# spring data jpa에서 save 내부 원리
 
 ## 문제
 
@@ -23,7 +23,7 @@
 
 ## JpaRepository의 구조
 
-기본적으로 `JpaRepository` 는 다음과 같은 구조를 갖고있습니다. 여기서 save는 `CrudRepository` 에서 인터페이스를 제공합니다. 참고로 `PagingAndSortingRepository`는 docs에서 나와있듯 `CrudRepository` 의 Extension으로, pagination과 sorting을 이용한 조회 method를 제공합니다. 
+기본적으로 `JpaRepository` 는 다음과 같은 구조를 갖고 있습니다. 여기서 save는 `CrudRepository` 에서 인터페이스를 제공합니다. 참고로 `PagingAndSortingRepository`는 docs에서 나와있듯 `CrudRepository` 의 Extension으로, pagination과 sorting을 이용한 조회 method를 제공합니다. 
 
 <img src="https://raw.githubusercontent.com/ChoiEungi/git-blog-image/upload/2022-08-24-17%3A24%3A29.png">
 
