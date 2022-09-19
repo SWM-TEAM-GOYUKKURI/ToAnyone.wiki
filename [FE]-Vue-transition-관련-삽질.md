@@ -13,4 +13,4 @@
 
 `./node_modules/@vue/runtime-dom/dist/runtime-dom.esm-bundler.js`의 `applyTransition()` 함수에서, `newPos`가 ~~(개발자 입장에서)~~ 의도하지 않은 x축, y축 값을 가지고 있음. 이로 인해 현재 위치와 새로 적용될 위치의 차이값인 `dx`, `dy`의 계산이 부정확해진 것.
 
-CSS `box-sizing` 문제인가??
+CSS `box-sizing` 문제일수도 있지 않을까??
